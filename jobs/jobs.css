@@ -1,0 +1,51 @@
+
+:root{
+  --ink:#0A0C10; --ink-2:#11141B;
+  --line:rgba(255,255,255,.09); --line-2:rgba(255,255,255,.14);
+  --text:#F3F1EC; --muted:#A9AEB8; --muted-2:#8A909C;
+  --gold:#E9B95A; --gold-2:#F6D894;
+  --paper:#F5F3EE; --paper-2:#ECE8E0; --paper-line:#DCD6CA;
+  --ptext:#14161B; --pmuted:#555B66;
+  --wrap:860px;
+  --font:"Inter","SF Pro Text",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --display:"Inter Tight","SF Pro Display",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.12;letter-spacing:-.025em}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+@media (min-width:768px){.wrap{padding:0 32px}}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(10,12,16,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:800;letter-spacing:.18em;font-size:15px}
+.brand-mark{display:block;flex:none;width:25.83px;height:30px;fill:#fff}
+.brand small{display:block;font-size:10px;letter-spacing:.24em;color:var(--muted-2);font-weight:600;margin-top:1px}
+.nav{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+.nav a{text-decoration:none}
+.nav a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:650;font-size:15px;text-decoration:none;border:1px solid transparent}
+.btn-primary{background:linear-gradient(135deg,var(--gold-2),var(--gold));color:#1A1206}
+.btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border-color:var(--line-2)}
+.header-cta{min-height:40px;padding:9px 18px;font-size:14px}
+main{padding:56px 0 72px}
+.kicker{display:inline-block;color:var(--gold);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:650;margin-bottom:14px}
+h1{font-size:clamp(28px,5vw,44px);margin-bottom:16px}
+.lede{font-size:18px;color:var(--muted);margin-bottom:28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 40px}
+.panel{background:var(--paper);color:var(--ptext);border-radius:18px;padding:28px 24px;margin:28px 0}
+.panel h2{margin-bottom:12px;font-size:22px}
+.panel p,.panel li{color:var(--pmuted)}
+.panel ul{margin:0 0 1em;padding-left:1.2em}
+.cities{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px 16px;list-style:none;padding:0;margin:0 0 1em}
+.job-cards{display:grid;gap:16px;margin:28px 0}
+@media (min-width:700px){.job-cards{grid-template-columns:1fr 1fr}}
+.card{display:block;text-decoration:none;border:1px solid var(--line-2);border-radius:18px;padding:24px;background:var(--ink-2)}
+.card:hover{border-color:var(--gold)}
+.card h2{font-size:22px;margin-bottom:8px}
+.card p{color:var(--muted);margin:0}
+.site-footer{border-top:1px solid var(--line);padding:28px 0 36px;color:var(--muted-2);font-size:14px}
+.site-footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+.site-footer a{color:var(--muted)}
