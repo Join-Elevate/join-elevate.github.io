@@ -1,0 +1,260 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "JobPosting",
+  "title": "Summer Sales Representative - Fiber Internet (Hawx)",
+  "description": "<p>Pay is commission-based, and results vary. The average rep earns about $30,000 for the summer.</p>\n<p>Elevate Marketing is hiring for a full-time summer sales role selling fiber internet in 30 different states. Elevate Marketing is an authorized sales partner of Hawx. This posting is for the fiber internet role. We also hire for a summer pest control sales role if that is a better fit.</p>\n<p>Pre-season training is in April 2027. The main season runs May through August 2027, which is built to fit the school year.</p>\n<p>This is in-person, customer-facing sales. You will represent Hawx in a local market, start conversations with homeowners, explain the fiber internet offer, and help customers get set up. You work on a team, with daily coaching and a clear scoreboard, and there is a path toward leadership for people who perform and develop others. Some fiber work can continue after August for students who want to stay on.</p>\n<p>Schedule: This is a full-time summer schedule, typically six days a week during the season, with one day off. A typical day includes a morning team meeting and training, then in-person customer conversations through the afternoon and evening.</p>\n<p>Qualifications: No prior sales experience is required. No specific education, degree, or major is required. We hire for skills we can train: clear communication, coachability, competitiveness, resilience, customer service, time management, and a strong work ethic. Students in any major and any class year are welcome, including freshmen, sophomores, juniors, seniors, and recent graduates. Opportunities are available in 30 different states. You may work in a market near home or in another location, depending on team needs.</p>\n<p>How to apply: Use the application form at https://join-elevate.github.io/#apply. If you would rather start with a short call, schedule a time at https://calendly.com/peterdouglas. Applications are reviewed on a rolling basis.</p>",
+  "datePosted": "2026-11-28",
+  "validThrough": "2027-08-31T23:59:59-06:00",
+  "employmentType": [
+    "FULL_TIME",
+    "TEMPORARY"
+  ],
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Elevate Marketing",
+    "sameAs": "https://join-elevate.github.io/",
+    "logo": "https://join-elevate.github.io/img/og-image.png",
+    "url": "https://join-elevate.github.io/"
+  },
+  "jobLocation": [
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chicago",
+        "addressRegion": "IL",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Boston",
+        "addressRegion": "MA",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Philadelphia",
+        "addressRegion": "PA",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Washington",
+        "addressRegion": "DC",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Atlanta",
+        "addressRegion": "GA",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Raleigh",
+        "addressRegion": "NC",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Charlotte",
+        "addressRegion": "NC",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nashville",
+        "addressRegion": "TN",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Miami",
+        "addressRegion": "FL",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Tampa",
+        "addressRegion": "FL",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Columbus",
+        "addressRegion": "OH",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Detroit",
+        "addressRegion": "MI",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Minneapolis",
+        "addressRegion": "MN",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dallas",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Houston",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Denver",
+        "addressRegion": "CO",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Salt Lake City",
+        "addressRegion": "UT",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Phoenix",
+        "addressRegion": "AZ",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Los Angeles",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Diego",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Francisco",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Seattle",
+        "addressRegion": "WA",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Portland",
+        "addressRegion": "OR",
+        "addressCountry": "US"
+      }
+    }
+  ],
+  "url": "https://join-elevate.github.io/jobs/summer-sales-fiber/",
+  "directApply": true,
+  "identifier": {
+    "@type": "PropertyValue",
+    "name": "Elevate Marketing",
+    "value": "summer-sales-fiber-2027"
+  },
+  "industry": "Sales",
+  "occupationalCategory": "41-3099",
+  "workHours": "Full-time summer schedule, typically six days a week during the season, with one day off.",
+  "jobStartDate": "2027-04",
+  "responsibilities": "Represent Hawx in a local market, start conversations with homeowners, explain the offer, and help customers get set up. Work on a team with daily coaching.",
+  "qualifications": "No prior sales experience is required. Clear communication, coachability, competitiveness, resilience, and a strong work ethic.",
+  "incentiveCompensation": "Commission-based; results vary. The average rep earns about $30,000 for the summer."
+}

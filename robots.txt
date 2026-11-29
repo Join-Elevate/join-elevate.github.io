@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://join-elevate.github.io/sitemap.xml
