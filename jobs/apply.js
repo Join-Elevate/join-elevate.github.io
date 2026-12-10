@@ -64,7 +64,7 @@
         var ctl=('AbortController' in window)?new AbortController():null; var to=setTimeout(function(){ if(ctl) ctl.abort(); },20000);
         function fail(){
           clearTimeout(to);
-          err.innerHTML='<b>Something went wrong, please try again.</b> Your application was not sent. Tap the Submit application button below to retry.';
+          err.innerHTML='<b>Something went wrong, please try again.</b> Your application was not sent. Tap Submit application to try again.';
           err.classList.add('show'); btn.disabled=false; btn.innerHTML=btnHTML; err.scrollIntoView({block:'center',behavior:'smooth'});
         }
         fetch('https://formsubmit.co/ajax/peterdouglas32@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d),signal:ctl?ctl.signal:undefined})
