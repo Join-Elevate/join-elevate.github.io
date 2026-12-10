@@ -88,6 +88,8 @@
   .hero .lede{margin-top:22px;font-size:clamp(1.05rem,2.6vw,1.25rem);color:#C9CDD5;max-width:40rem;line-height:1.6}
   .cta-row{display:flex;flex-direction:column;gap:12px;margin-top:32px}
   @media (min-width:560px){.cta-row{flex-direction:row;flex-wrap:wrap}}
+  .hero-pay{margin-top:18px;font-size:15.5px;color:var(--gold-2);max-width:34rem;line-height:1.5}
+  .hero-pay strong{color:#fff}
   .hero-note{margin-top:16px;font-size:13.5px;color:var(--muted-2);display:flex;align-items:center;gap:8px}
   .hero-note .icon{width:16px;height:16px;color:var(--gold)}
   .hero-grid{display:grid;gap:48px;align-items:center}
@@ -357,6 +359,12 @@
   .thanks h3{margin-top:20px;font-size:1.6rem}
   .thanks p{margin-top:10px;color:var(--pmuted);max-width:28rem;margin-left:auto;margin-right:auto}
   .thanks .btn{margin-top:22px}
+  .thanks .btn-lg{min-height:58px;font-size:17px;width:100%;max-width:26rem}
+  .thanks .alt-contact{font-size:13.5px}
+  .next-steps{text-align:left;list-style:none;counter-reset:s;padding:0;margin:18px auto 6px;max-width:30rem}
+  .next-steps li{counter-increment:s;position:relative;padding:0 0 12px 38px;color:var(--pmuted);font-size:15px;line-height:1.45}
+  .next-steps li::before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--ptext);color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center}
+  .next-steps b{color:var(--ptext)}
   .form-card.done form{display:none}
   .form-card.done .thanks{display:block}
 
@@ -468,6 +476,7 @@
         <a href="#apply" class="btn btn-primary">Apply now <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a href="https://ig.me/m/elevatesales.official" target="_blank" rel="noopener" class="btn btn-ghost"><svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg> DM “ELEVATE” on Instagram</a>
       </div>
+      <p class="hero-pay"><strong>100% commission, no base pay.</strong> The average rep earns about $30,000 for the summer. Results vary.</p>
       <p class="hero-note"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Two-minute application. No experience required.</p>
       <a class="reps-row" href="#wins"><span class="avatars"><span class="av" style="--cx:0.88;--cy:0.31"><img src="img/maddox-preder.webp" width="640" height="639" alt="Maddox Preder" loading="lazy" decoding="async"></span><span class="av" style="--cx:0.87;--cy:0.52"><img src="img/rickey-bessinger.webp" width="640" height="639" alt="Rickey Bessinger" loading="lazy" decoding="async"></span><span class="av" style="--cx:0.86;--cy:0.45"><img src="img/zack-cheney.webp" width="640" height="639" alt="Zack Cheney" loading="lazy" decoding="async"></span><span class="av" style="--cx:0.79;--cy:0.51"><img src="img/patrick-zupic.webp" width="640" height="639" alt="Patrick Zupic" loading="lazy" decoding="async"></span><span class="av av-more" aria-label="150 plus active reps">150+</span></span><span><b>Real reps. Real wins.</b>See the wall of wins →</span></a>
       </div>
@@ -531,7 +540,7 @@
         <article class="pillar reveal">
           <div class="num">01</div>
           <h3>Learn sales</h3>
-          <p>Master the highest-income skill in the world. The ability to sell opens every door: business, investing, leadership.</p>
+          <p>Master the highest-income skill in the world. The ability to sell opens opportunities in business, investing and leadership.</p>
           <ul>
             <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Proven scripts, role-play and field training</li>
             <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>One-on-one coaching from experienced managers</li>
@@ -591,7 +600,7 @@
             <span class="tag"><svg class="icon" style="width:14px;height:14px" aria-hidden="true"><use href="#i-calendar"/></svg>Year-round</span>
           </div>
           <h3>Fiber internet</h3>
-          <p>Year-round fiber internet sales. A growing market, consistent demand and a product people actually want when you knock.</p>
+          <p>Year-round fiber internet sales. A growing market, consistent demand and a product people actually want, with a team behind you.</p>
           <ul>
             <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Sell twelve months a year, not just summer</li>
             <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>A clear upgrade homeowners are glad to hear about</li>
@@ -616,7 +625,7 @@
           <div class="card">
             <h3>Sales Rep</h3>
             <div class="req"><span>Where everyone starts</span></div>
-            <p>Learn the system, produce on the doors and live the values. Get hands-on training and a manager in your corner from day one.</p>
+            <p>Learn the system, produce in the field and live the values. Get hands-on training and a manager in your corner from day one.</p>
           </div>
         </li>
         <li class="level reveal">
@@ -675,7 +684,7 @@
         </article>
         <article class="c-card reveal">
           <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg></div>
-          <div><h3>Personal mentorship</h3><p>A manager who knows your goals and invests in you one-on-one, on and off the doors.</p></div>
+          <div><h3>Personal mentorship</h3><p>A manager who knows your goals and invests in you one-on-one, in the field and beyond.</p></div>
         </article>
         <article class="c-card reveal">
           <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg></div>
@@ -691,7 +700,7 @@
       <div class="section-head reveal">
         <span class="kicker">Earnings</span>
         <h2 id="earn-title">Real numbers. No inflation.</h2>
-        <p>These ranges come from our team. The work is hard, and the pay reflects it. Commission is uncapped, so your ceiling is yours to set.</p>
+        <p>The average rep earns about $30,000 for the summer. These ranges come from our team. The work is hard, and the pay reflects it. Commission is 100% with no base pay and uncapped, so your ceiling is yours to set.</p>
       </div>
       <div class="earn">
         <article class="e-card reveal">
@@ -724,11 +733,11 @@
       <div class="section-head reveal">
         <span class="kicker">Wall of wins</span>
         <h2 id="wins-title">Real reps. Real results.</h2>
-        <p>Straight from our Instagram. Every person on this wall started at their first door, just like you will.</p>
+        <p>Straight from our Instagram. Every person on this wall started with their first sale, just like you will.</p>
       </div>
       <ul class="photo-pair" aria-label="Elevate reps with award plaques">
-        <li class="reveal"><figure class="ph"><img src="img/d2dcon-award-stage.webp" width="1200" height="1493" alt="Two Elevate Sales reps on stage at D2DCon, one holding an award plaque" loading="lazy" decoding="async" style="object-position:50% 42%"></figure></li>
-        <li class="reveal"><figure class="ph"><img src="img/d2dcon-award-backdrop.webp" width="1200" height="1525" alt="Two Elevate Sales reps holding award plaques in front of the D2DCon backdrop" loading="lazy" decoding="async" style="object-position:50% 45%"></figure></li>
+        <li class="reveal"><figure class="ph"><img src="img/d2dcon-award-stage.webp" width="1200" height="1493" alt="Two Elevate Sales reps on stage at an awards event, one holding an award plaque" loading="lazy" decoding="async" style="object-position:50% 42%"></figure></li>
+        <li class="reveal"><figure class="ph"><img src="img/d2dcon-award-backdrop.webp" width="1200" height="1525" alt="Two Elevate Sales reps holding award plaques at an awards event" loading="lazy" decoding="async" style="object-position:50% 45%"></figure></li>
       </ul>
       <div class="wins-group">
         <div class="wins-label reveal"><h3><svg class="icon" aria-hidden="true"><use href="#i-bug"/></svg>Pest control team</h3><span>@elevatesales.official</span></div>
@@ -772,7 +781,7 @@
         <li class="step reveal"><span class="n">1</span><h3>Apply</h3><p>Fill out the short form below. It takes about two minutes.</p></li>
         <li class="step reveal"><span class="n">2</span><h3>Interview</h3><p>A few quick calls to see if it's a mutual fit and answer your questions.</p></li>
         <li class="step reveal"><span class="n">3</span><h3>Onboard</h3><p>Sign your agreement, get placed on a team and start training.</p></li>
-        <li class="step reveal"><span class="n">4</span><h3>Start earning</h3><p>Hit the doors with your team. Your commissions start with your first sale.</p></li>
+        <li class="step reveal"><span class="n">4</span><h3>Start earning</h3><p>Get out in the field with your team. Your commissions start with your first sale.</p></li>
       </ol>
     </div>
   </section>
@@ -907,10 +916,11 @@
                 <option value="" selected disabled>Select</option>
                 <option>Instagram</option>
                 <option>TikTok</option>
+                <option>Handshake</option>
+                <option>Facebook</option>
+                <option>Google</option>
                 <option>Friend or current rep</option>
                 <option>Campus event</option>
-                <option>Indeed / job board</option>
-                <option>LinkedIn</option>
                 <option>Other</option>
               </select>
             </div>
@@ -934,8 +944,15 @@
         <div class="thanks" id="thanks" tabindex="-1" aria-live="polite">
           <div class="ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></div>
           <h3>Application received.</h3>
-          <p>Thanks for applying to Elevate. A manager will reach out soon, usually within 24 hours. Want to move faster? DM <span class="kbd">ELEVATE</span> to @elevatesales.official.</p>
-          <a href="https://ig.me/m/elevatesales.official" target="_blank" rel="noopener" class="btn btn-dark"><svg class="icon" aria-hidden="true"><use href="#i-ig"/></svg> Open Instagram</a>
+          <p>Thanks for applying to Elevate. Here is what happens next:</p>
+          <ol class="next-steps">
+            <li><b>A manager reviews your application</b> and reaches out, usually within 24 hours.</li>
+            <li><b>Short intro call.</b> You learn about the pest control and fiber teams and ask anything you want.</li>
+            <li><b>If it is a fit,</b> you sign your agreement and start training in April 2027.</li>
+          </ol>
+          <p>Want to move faster? Pick a time that works for you right now.</p>
+          <a href="https://calendly.com/peterdouglas" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Book a call now</a>
+          <p class="alt-contact">Prefer Instagram? DM <span class="kbd">ELEVATE</span> to <a href="https://ig.me/m/elevatesales.official" target="_blank" rel="noopener">@elevatesales.official</a>.</p>
         </div>
       </div>
     </div>
@@ -1041,46 +1058,14 @@
     new IntersectionObserver(function(en){ atForm = en[0].isIntersecting; setBar(); }, {threshold:0.05}).observe(apply);
   }
 
-  // FormSubmit: AJAX submit with thank-you state
-  var form = document.getElementById('apply-form');
-  var card = document.getElementById('form-card');
-  var err = document.getElementById('form-error');
-  var btn = document.getElementById('submit-btn');
-  var btnHTML = btn.innerHTML;
+  // Phone validation (submit handling and source tracking live in /jobs/apply.js)
   var phone = document.getElementById('f-phone');
   phone.addEventListener('input', function(){
     var digits = phone.value.replace(/\D/g,'');
     phone.setCustomValidity(phone.value && digits.length < 10 ? 'Please enter a 10-digit phone number.' : '');
   });
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    err.classList.remove('show');
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      var bad = form.querySelector(':invalid');
-      if (bad) bad.focus();
-      return;
-    }
-    btn.disabled = true; btn.textContent = 'Sending…';
-    var data = {};
-    new FormData(form).forEach(function(v, k){ data[k] = v; });
-    data._replyto = data.email;
-    fetch('https://formsubmit.co/ajax/peterdouglas32@gmail.com', {method:'POST', headers:{'Content-Type':'application/json', 'Accept':'application/json'}, body:JSON.stringify(data)})
-      .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json().catch(function(){ return {}; }); })
-      .then(function(res){
-        if (res && (res.success === false || res.success === 'false') && !/activat/i.test(res.message || '')) throw new Error(res.message || 'failed');
-        card.classList.add('done');
-        var t = document.getElementById('thanks');
-        card.scrollIntoView({behavior:'smooth', block:'center'});
-        t.focus({preventScroll:true});
-      })
-      .catch(function(){
-        err.innerHTML = 'Something went wrong sending your application. Please try again, or DM <b>ELEVATE</b> to <a href="https://ig.me/m/elevatesales.official" target="_blank" rel="noopener">@elevatesales.official</a>.';
-        err.classList.add('show');
-        btn.disabled = false; btn.innerHTML = btnHTML;
-      });
-  });
 })();
 </script>
+<script src="/jobs/apply.js" defer></script>
 </body>
 </html>
