@@ -31,7 +31,7 @@
     "@type": "Organization",
     "name": "Elevate Marketing",
     "sameAs": "https://join-elevate.github.io/",
-    "logo": "https://join-elevate.github.io/img/og-image.png",
+    "logo": "https://join-elevate.github.io/img/elevate-icon-512.png",
     "url": "https://join-elevate.github.io/"
   },
   "jobLocation": {
@@ -58,7 +58,7 @@
 }
 </script>
 </head>
-<body>
+<body class="has-apply-bar">
 <header class="site-header">
   <div class="wrap">
     <a href="/" class="brand" aria-label="Elevate Sales home">
@@ -78,11 +78,24 @@
     <span class="kicker">Summer 2027 · Boise, ID · Hawx</span>
     <h1>Summer Sales Rep – Pest Control &amp; Fiber Internet in Boise, ID</h1>
     <p class="lede">Elevate Marketing is an authorized sales partner of Hawx. Sell pest control and fiber internet this summer around Boise, ID. 100% commission, no base pay. The average rep earns about $30,000.</p>
-    <div class="cta-row">
+    <div class="pay-chips" aria-label="Pay at a glance">
+      <div class="pay-chip main"><b>$30,000</b><span>average rep earnings for the summer</span></div>
+      <div class="pay-chip"><b>100%</b><span>commission, no base pay</span></div>
+      <div class="pay-chip"><b>30</b><span>different states</span></div>
+    </div>
+    <p class="pay-note">Results vary. Reps are independent contractors (1099).</p>
+        <div class="cta-row">
       <a class="btn btn-primary" href="#apply">Apply now</a>
       <a class="btn btn-ghost" href="https://calendly.com/peterdouglas">Book a short call</a>
     </div>
-    <div class="panel">
+    <section class="proof" aria-labelledby="proof-h">
+      <h2 id="proof-h">Real reps. Real results.</h2>
+      <p>Recent wins from our teams, straight from our Instagram.</p>
+      <ul class="proof-grid"><li><figure><img src="/img/tristen-wood.webp" width="640" height="639" alt="Tristen Wood, Elevate Sales recognition post" loading="lazy" decoding="async"><figcaption><b>Tristen Wood</b>$200K as a rookie · Pest control</figcaption></figure></li><li><figure><img src="/img/zack-cheney.webp" width="640" height="639" alt="Zack Cheney, Elevate Sales recognition post" loading="lazy" decoding="async"><figcaption><b>Zack Cheney</b>$275K in personal revenue · Pest control</figcaption></figure></li><li><figure><img src="/img/jason-jutila.webp" width="481" height="640" alt="Jason Jutila, Elevate Sales recognition post" loading="lazy" decoding="async"><figcaption><b>Jason Jutila</b>10 deals · Sept 12, 2026 · Fiber</figcaption></figure></li><li><figure><img src="/img/pabu-singh.webp" width="512" height="640" alt="Pabu Singh, Elevate Sales recognition post" loading="lazy" decoding="async"><figcaption><b>Pabu Singh</b>9 deals · Sept 17, 2026 · Fiber</figcaption></figure></li></ul>
+      <div class="proof-stats"><span><b>150+</b> active reps</span><span><b>30</b> different states</span><span><b>Hawx</b> authorized sales partner</span></div>
+      <p class="proof-foot">These are individual results and are not typical. The average rep earns about $30,000 for the summer; results vary. <a href="/#wins">See the full wall of wins</a>.</p>
+    </section>
+        <div class="panel">
       <h2>The role</h2>
       <p><strong>100% commission, no base pay.</strong> Results vary. The average rep earns about $30,000 for the summer. Reps are independent contractors (1099).</p>
       <p>Elevate Marketing is hiring full-time summer sales reps for opportunities in and around Boise, ID. Elevate is an authorized sales partner of Hawx, and you sell both pest control and fiber internet, so you can talk to people about whichever one fits their home. Elevate works in 30 different states, and you may work in a market near Boise or in another location, depending on team needs.</p>
@@ -101,7 +114,7 @@
     <input type="hidden" name="_captcha" value="false">
     <input type="hidden" name="role_applied" value="Summer Sales Rep – Pest Control &amp; Fiber Internet">
     <input type="hidden" name="product_interest" value="Both / not sure">
-    <input type="hidden" name="heard_about" value="Google job listing / Elevate jobs page">
+    <input type="hidden" name="heard_about" value="Elevate jobs page (source not detected)">
     <p class="bot-field" aria-hidden="true"><label>Leave blank: <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
     <h3>Apply in about two minutes</h3>
     <p class="sub">A manager will reach out to set up a quick intro call. You can also <a href="https://calendly.com/peterdouglas">book a time on Calendly</a>.</p>
@@ -124,34 +137,32 @@
     <button type="submit" class="btn btn-dark" id="submit-btn">Submit application</button>
     <div class="form-error" id="form-error" role="alert"></div>
   </form>
-  <div class="thanks" id="thanks" tabindex="-1" aria-live="polite"><h3>Application received.</h3><p>Thanks! A manager will reach out soon. Want to move faster? <a href="https://calendly.com/peterdouglas">Book a short call</a>.</p></div>
+  <div class="thanks" id="thanks" tabindex="-1" aria-live="polite">
+    <div class="ok" aria-hidden="true">&#10003;</div>
+    <h3>Application received.</h3>
+    <p>Thank you for applying. Here is what happens next:</p>
+    <ol class="next-steps">
+      <li><b>A manager reviews your application</b> and reaches out, usually within 24 hours.</li>
+      <li><b>Short intro call.</b> You learn about the pest control and fiber roles and ask anything you want.</li>
+      <li><b>If it is a fit,</b> you sign your agreement and start training in April 2027.</li>
+    </ol>
+    <p>Want to move faster? Pick a time that works for you right now.</p>
+    <a class="btn btn-primary btn-lg" href="https://calendly.com/peterdouglas">Book a call now</a>
+  </div>
 </div>
-<script>
-(function(){
-  var form=document.getElementById('apply-form'),card=document.getElementById('form-card'),err=document.getElementById('form-error'),btn=document.getElementById('submit-btn');
-  form.addEventListener('submit',function(e){
-    e.preventDefault(); err.classList.remove('show');
-    if(!form.checkValidity()){form.reportValidity();return;}
-    btn.disabled=true; btn.textContent='Sending…';
-    var d={}; new FormData(form).forEach(function(v,k){d[k]=v;}); d._replyto=d.email; d.source_page=location.href;
-    fetch('https://formsubmit.co/ajax/peterdouglas32@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
-     .then(function(r){if(!r.ok)throw new Error(r.status);return r.json().catch(function(){return {};});})
-     .then(function(res){if(res&&(res.success===false||res.success==='false')&&!/activat/i.test(res.message||''))throw new Error('failed');card.classList.add('done');document.getElementById('thanks').focus();})
-     .catch(function(){err.textContent='Something went wrong sending your application. Please try again, or book a call at calendly.com/peterdouglas.';err.classList.add('show');btn.disabled=false;btn.textContent='Submit application';});
-  });
-})();
-</script>
       <p>Looking for the other track? See the <a href="/jobs/boise-id/experienced-pest-sales-team-lead/">Experienced Pest Control Sales Rep / Team Lead role in Boise, ID</a>.</p>
       <h2>Hiring in nearby markets</h2>
       <ul class="linklist"><li><a href="/jobs/salt-lake-city-ut/">Salt Lake City, UT</a></li><li><a href="/jobs/denver-co/">Denver, CO</a></li><li><a href="/jobs/">All cities</a></li></ul>
     </div>
   </div>
 </main>
+<div class="apply-bar" id="apply-bar"><span><b>Avg. rep earns about $30,000</b>100% commission, no base pay</span><a class="btn btn-primary" href="#apply">Apply now</a></div>
 <footer class="site-footer">
   <div class="wrap">
     <span>© 2026 Elevate Marketing LLC</span>
     <span><a href="/jobs/">Open roles</a> · <a href="/">Home</a> · Commission-based roles. Individual results vary.</span>
   </div>
 </footer>
+<script src="/jobs/apply.js" defer></script>
 </body>
 </html>

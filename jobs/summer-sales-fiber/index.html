@@ -32,7 +32,7 @@
     "@type": "Organization",
     "name": "Elevate Marketing",
     "sameAs": "https://join-elevate.github.io/",
-    "logo": "https://join-elevate.github.io/img/og-image.png",
+    "logo": "https://join-elevate.github.io/img/elevate-icon-512.png",
     "url": "https://join-elevate.github.io/"
   },
   "jobLocation": [
@@ -279,7 +279,7 @@
 }
 </script>
 </head>
-<body>
+<body class="has-apply-bar">
 <header class="site-header">
   <div class="wrap">
     <a href="/" class="brand" aria-label="Elevate Sales home">
@@ -299,11 +299,24 @@
     <span class="kicker">Summer 2027 · Hawx</span>
     <h1>Summer Sales Representative — Fiber Internet (Hawx)</h1>
     <p class="lede">Elevate Marketing is an authorized sales partner of Hawx. Opportunities are available in 30 different states. We also hire for a summer pest control sales role if that is a better fit.</p>
-    <div class="cta-row">
+    <div class="pay-chips" aria-label="Pay at a glance">
+      <div class="pay-chip main"><b>$30,000</b><span>average rep earnings for the summer</span></div>
+      <div class="pay-chip"><b>100%</b><span>commission, no base pay</span></div>
+      <div class="pay-chip"><b>30</b><span>different states</span></div>
+    </div>
+    <p class="pay-note">Results vary. Reps are independent contractors (1099).</p>
+        <div class="cta-row">
       <a class="btn btn-primary" href="#apply">Apply on the website</a>
       <a class="btn btn-ghost" href="https://calendly.com/peterdouglas">Book a short call</a>
     </div>
-    <div class="panel">
+    <section class="proof" aria-labelledby="proof-h">
+      <h2 id="proof-h">Real reps. Real results.</h2>
+      <p>Recent wins from our teams, straight from our Instagram.</p>
+      <ul class="proof-grid"><li><figure><img src="/img/jason-jutila.webp" width="481" height="640" alt="Jason Jutila, Elevate Sales recognition post" loading="lazy" decoding="async"><figcaption><b>Jason Jutila</b>10 deals · Sept 12, 2026 · Fiber</figcaption></figure></li><li><figure><img src="/img/pabu-singh.webp" width="512" height="640" alt="Pabu Singh, Elevate Sales recognition post" loading="lazy" decoding="async"><figcaption><b>Pabu Singh</b>9 deals · Sept 17, 2026 · Fiber</figcaption></figure></li><li><figure><img src="/img/oliver-owens.webp" width="512" height="640" alt="Oliver Owens, Elevate Sales recognition post" loading="lazy" decoding="async"><figcaption><b>Oliver Owens</b>8 deals · Sept 14, 2026 · Fiber</figcaption></figure></li><li><figure><img src="/img/piers-rodd.webp" width="481" height="640" alt="Piers Rodd, Elevate Sales recognition post" loading="lazy" decoding="async"><figcaption><b>Piers Rodd</b>7 deals · Sept 18, 2026 · Fiber</figcaption></figure></li></ul>
+      <div class="proof-stats"><span><b>150+</b> active reps</span><span><b>30</b> different states</span><span><b>Hawx</b> authorized sales partner</span></div>
+      <p class="proof-foot">These are individual results and are not typical. The average rep earns about $30,000 for the summer; results vary. <a href="/#wins">See the full wall of wins</a>.</p>
+    </section>
+        <div class="panel">
       <h2>The role</h2>
       <p><strong>100% commission, no base pay.</strong> Results vary. The average rep earns about $30,000 for the summer. Reps are independent contractors (1099).</p>
       <p>Pre-season training is in April 2027. The main season runs May through August 2027, which is built to fit the school year.</p>
@@ -323,7 +336,7 @@
     <input type="hidden" name="_captcha" value="false">
     <input type="hidden" name="role_applied" value="Summer Sales Representative - Fiber Internet (Hawx)">
     <input type="hidden" name="product_interest" value="Fiber internet">
-    <input type="hidden" name="heard_about" value="Google job listing / Elevate jobs page">
+    <input type="hidden" name="heard_about" value="Elevate jobs page (source not detected)">
     <p class="bot-field" aria-hidden="true"><label>Leave blank: <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
     <h3>Apply in about two minutes</h3>
     <p class="sub">A manager will reach out to set up a quick intro call. You can also <a href="https://calendly.com/peterdouglas">book a time on Calendly</a>.</p>
@@ -346,23 +359,19 @@
     <button type="submit" class="btn btn-dark" id="submit-btn">Submit application</button>
     <div class="form-error" id="form-error" role="alert"></div>
   </form>
-  <div class="thanks" id="thanks" tabindex="-1" aria-live="polite"><h3>Application received.</h3><p>Thanks! A manager will reach out soon. Want to move faster? <a href="https://calendly.com/peterdouglas">Book a short call</a>.</p></div>
+  <div class="thanks" id="thanks" tabindex="-1" aria-live="polite">
+    <div class="ok" aria-hidden="true">&#10003;</div>
+    <h3>Application received.</h3>
+    <p>Thank you for applying. Here is what happens next:</p>
+    <ol class="next-steps">
+      <li><b>A manager reviews your application</b> and reaches out, usually within 24 hours.</li>
+      <li><b>Short intro call.</b> You learn about the pest control and fiber roles and ask anything you want.</li>
+      <li><b>If it is a fit,</b> you sign your agreement and start training in April 2027.</li>
+    </ol>
+    <p>Want to move faster? Pick a time that works for you right now.</p>
+    <a class="btn btn-primary btn-lg" href="https://calendly.com/peterdouglas">Book a call now</a>
+  </div>
 </div>
-<script>
-(function(){
-  var form=document.getElementById('apply-form'),card=document.getElementById('form-card'),err=document.getElementById('form-error'),btn=document.getElementById('submit-btn');
-  form.addEventListener('submit',function(e){
-    e.preventDefault(); err.classList.remove('show');
-    if(!form.checkValidity()){form.reportValidity();return;}
-    btn.disabled=true; btn.textContent='Sending…';
-    var d={}; new FormData(form).forEach(function(v,k){d[k]=v;}); d._replyto=d.email; d.source_page=location.href;
-    fetch('https://formsubmit.co/ajax/peterdouglas32@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)})
-     .then(function(r){if(!r.ok)throw new Error(r.status);return r.json().catch(function(){return {};});})
-     .then(function(res){if(res&&(res.success===false||res.success==='false')&&!/activat/i.test(res.message||''))throw new Error('failed');card.classList.add('done');document.getElementById('thanks').focus();})
-     .catch(function(){err.textContent='Something went wrong sending your application. Please try again, or book a call at calendly.com/peterdouglas.';err.classList.add('show');btn.disabled=false;btn.textContent='Submit application';});
-  });
-})();
-</script>
       <h2>Find a city near you</h2>
       <p>See <a href="/jobs/">all cities we are hiring in</a>.</p>
       <h2>How to apply</h2>
@@ -372,11 +381,13 @@
     
   </div>
 </main>
+<div class="apply-bar" id="apply-bar"><span><b>Avg. rep earns about $30,000</b>100% commission, no base pay</span><a class="btn btn-primary" href="#apply">Apply now</a></div>
 <footer class="site-footer">
   <div class="wrap">
     <span>© 2026 Elevate Marketing LLC</span>
     <span><a href="/jobs/">Open roles</a> · <a href="#apply">Apply</a> · Commission-based roles. Individual results vary.</span>
   </div>
 </footer>
+<script src="/jobs/apply.js" defer></script>
 </body>
 </html>
