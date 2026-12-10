@@ -1,6 +1,5 @@
 /* Elevate apply helper: source detection, strict form submit, sticky apply bar. No cookies, no third-party scripts. */
 (function(){
-  var CAL='https://calendly.com/peterdouglas';
   var KEY='je_src';
 
   function clean(s){return String(s||'').replace(/[^\w .\-\/+]/g,'').slice(0,60);}
@@ -65,7 +64,7 @@
         var ctl=('AbortController' in window)?new AbortController():null; var to=setTimeout(function(){ if(ctl) ctl.abort(); },20000);
         function fail(){
           clearTimeout(to);
-          err.innerHTML='<b>Your application was not sent.</b> Please try again in a moment, or <a href="'+CAL+'" target="_blank" rel="noopener">book a call at calendly.com/peterdouglas</a> and we will take it from there.';
+          err.innerHTML='<b>Something went wrong, please try again.</b> Your application was not sent. Tap the Submit application button below to retry.';
           err.classList.add('show'); btn.disabled=false; btn.innerHTML=btnHTML; err.scrollIntoView({block:'center',behavior:'smooth'});
         }
         fetch('https://formsubmit.co/ajax/peterdouglas32@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d),signal:ctl?ctl.signal:undefined})
