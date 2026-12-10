@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RSVP · Elevate Marketing Christmas Party</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --red:#7c1020; --red-deep:#5e0b18; --gold:#e4c46e; --gold-line:#be9846; --cream:#fcf4e2; --ink:#1a1414; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--red); color:var(--cream); font-family:"Cormorant Garamond", Georgia, serif; font-size:21px; line-height:1.45; }
+  .wrap { max-width:640px; margin:0 auto; padding:28px 18px 56px; }
+  .card { border:1px solid var(--gold-line); padding:36px 28px 40px; }
+  .logo { display:block; width:min(340px, 80%); margin:0 auto 28px; }
+  h1 { font-family:"Playfair Display", Georgia, serif; font-style:italic; font-weight:500; font-size:clamp(44px, 11vw, 68px); text-align:center; margin:0 0 18px; color:var(--cream); }
+  .rule { width:220px; height:1px; background:var(--gold); margin:0 auto 22px; }
+  .details { text-align:center; margin:0 0 8px; font-size:26px; font-weight:600; }
+  .details.small { font-size:24px; }
+  .tag { text-align:center; font-family:"Montserrat", sans-serif; font-size:13px; letter-spacing:.22em; color:var(--gold); text-transform:uppercase; margin:18px 0 6px; }
+  .we { text-align:center; font-style:italic; font-weight:600; color:var(--gold); font-size:23px; margin:0 0 30px; }
+  form { display:flex; flex-direction:column; gap:20px; }
+  label.q { display:block; font-weight:600; font-size:23px; margin-bottom:8px; }
+  .req { color:var(--gold); }
+  .opt { font-style:italic; font-weight:500; opacity:.85; font-size:19px; }
+  input[type=text], input[type=tel], input[type=email] { width:100%; padding:13px 14px; font:inherit; font-size:21px; color:var(--ink); background:#fffdf8; border:1px solid var(--gold-line); border-radius:4px; }
+  .choices { display:flex; gap:14px; }
+  .choice { flex:1; position:relative; }
+  .choice input { position:absolute; opacity:0; inset:0; cursor:pointer; }
+  .choice span { display:block; text-align:center; padding:12px; border:1px solid var(--gold); border-radius:4px; font-family:"Montserrat", sans-serif; font-size:16px; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); }
+  .choice input:checked + span { background:var(--gold); color:var(--red-deep); }
+  .choice input:focus-visible + span { outline:2px solid #fff; outline-offset:2px; }
+  .donation { border-top:1px solid var(--gold-line); border-bottom:1px solid var(--gold-line); padding:22px 6px; margin:6px 0; text-align:center; }
+  .donation h2 { font-family:"Montserrat", sans-serif; font-size:14px; letter-spacing:.22em; text-transform:uppercase; color:var(--gold); margin:0 0 10px; }
+  .donation p { margin:0; font-size:21px; }
+  .venmo { display:inline-block; margin-top:10px; font-weight:600; font-size:24px; color:var(--gold); }
+  button { font-family:"Montserrat", sans-serif; font-size:16px; letter-spacing:.18em; text-transform:uppercase; padding:16px; border:1px solid var(--gold); border-radius:4px; background:var(--gold); color:var(--red-deep); cursor:pointer; font-weight:600; }
+  button:disabled { opacity:.6; cursor:default; }
+  .honey { position:absolute; left:-9999px; }
+  .error { display:none; color:#ffe1e1; text-align:center; font-size:20px; }
+  .error.show { display:block; }
+  .thanks { display:none; text-align:center; padding:30px 0 10px; }
+  .thanks h2 { font-family:"Playfair Display", Georgia, serif; font-style:italic; font-weight:500; font-size:46px; margin:0 0 12px; }
+  .done .form-area { display:none; }
+  .done .thanks { display:block; }
+  @media (max-width:480px) { .card { padding:28px 18px 32px; } }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="card" id="card">
+      <img class="logo" src="logo.png" alt="Elevate Marketing logo">
+      <h1>Christmas Party</h1>
+      <div class="rule"></div>
+      <p class="details">Saturday, December 19 · 3:30 PM</p>
+      <p class="details small">Provo/Orem Office</p>
+      <p class="tag">Spouses invited</p>
+      <p class="we">White Elephant gift exchange · gifts<p class="we">White Elephant gift exchange · gifts provided</p>nbsp;provided</p>
+
+      <div class="form-area">
+        <form id="rsvp-form" novalidate>
+          <input type="hidden" name="_subject" value="Christmas Party RSVP">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <p class="honey" aria-hidden="true"><label>Don't fill this out: <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
+
+          <div>
+            <label class="q">Will you be attending? <span class="req">*</span></label>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="Attending" value="Yes" required><span>Yes</span></label>
+              <label class="choice"><input type="radio" name="Attending" value="No" required><span>No</span></label>
+            </div>
+          </div>
+
+          <div>
+            <label class="q" for="name">Guest full name <span class="req">*</span></label>
+            <input id="name" name="Guest full name" type="text" autocomplete="name" required>
+          </div>
+
+          <div>
+            <label class="q" for="plus">Plus-one or spouse's name <span class="opt">(optional)</span></label>
+            <input id="plus" name="Plus-one or spouse name" type="text">
+          </div>
+
+          <div>
+            <label class="q" for="contact">Phone or email <span class="opt">(optional, so we can follow up)</span></label>
+            <input id="contact" name="Phone or email" type="text">
+          </div>
+
+          <div class="donation">
+            <h2>Give a Gift This Christmas</h2>
+            <p>This Christmas, we're raising money to help a family in need. All proceeds will go toward buying gifts, which we'll deliver to that family on Saturday, December 19.</p>
+            <span class="venmo">Venmo any amount to Peter Douglas at "Peter Douglas 32"</span>
+          </div>
+
+          <p class="error" id="err">Something went wrong sending your RSVP. Please try again.</p>
+          <button type="submit" id="btn">Send RSVP</button>
+        </form>
+      </div>
+
+      <div class="thanks" id="thanks" tabindex="-1">
+        <h2>Thank you!</h2>
+        <p>Your RSVP has been received. We can't wait to celebrate with you.</p>
+      </div>
+    </div>
+  </main>
+<script>
+(function () {
+  var form = document.getElementById('rsvp-form');
+  var card = document.getElementById('card');
+  var err = document.getElementById('err');
+  var btn = document.getElementById('btn');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    err.classList.remove('show');
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    var data = {};
+    new FormData(form).forEach(function (v, k) { data[k] = v; });
+    fetch('https://formsubmit.co/ajax/peterdouglas32@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json().catch(function () { return {}; }); })
+      .then(function (res) {
+        if (res && (res.success === false || res.success === 'false')) throw new Error(res.message || 'failed');
+        card.classList.add('done');
+        document.getElementById('thanks').focus({ preventScroll: true });
+      })
+      .catch(function () {
+        err.classList.add('show');
+        btn.disabled = false; btn.textContent = 'Send RSVP';
+      });
+  });
+})();
+</script>
+</body>
+</html>
